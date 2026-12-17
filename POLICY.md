@@ -38,8 +38,3 @@ This is how I handle security bugs I find in software I do not own.
 
 - I am happy to be credited as `ElLewcho`. I do not ask for payment.
 - If someone else found the same bug, they are credited alongside me.
-
-## Not everything gets reported
-
-Some findings need such unusual conditions that they are curiosities, not risks. I keep notes on
-those and do not send them as vulnerabilities.
