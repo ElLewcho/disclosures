@@ -27,7 +27,7 @@ Ableton fixed it in Link 5.0 beta 4, which hardens message parsing.
 
 ## Affected
 
-Link releases before 5.0 beta 4. I'll give the exact range in the write-up.
+Earlier Link releases. I'll give the exact range in the write-up.
 
 ## Impact
 
