@@ -20,19 +20,18 @@ writeup:
 ## Summary
 
 [Ableton Link](https://github.com/Ableton/link) is the open-source library that keeps tempo and
-beat in step between music apps on a local network. It is built into Ableton Live and a large
-number of other apps and devices.
+beat in step between music apps on a local network. It's built into Ableton Live and a lot of other apps and devices.
 
-I reported a problem in how Link handled a malformed message received from the network. Ableton
-fixed it in Link 5.0 beta 4, which hardens message parsing.
+I reported a problem with how Link handled a malformed message coming in from the network.
+Ableton fixed it in Link 5.0 beta 4, which hardens message parsing.
 
 ## Affected
 
-Link releases before 5.0 beta 4. The exact range will be given in the write-up.
+Link releases before 5.0 beta 4. I'll give the exact range in the write-up.
 
 ## Impact
 
-Withheld until the fix is in a stable release.
+I'm keeping this back until the fix is in a stable release.
 
 ## Timeline
 
@@ -45,8 +44,8 @@ Withheld until the fix is in a stable release.
 ## Fix
 
 [Link 5.0 beta 4](https://github.com/Ableton/link/releases/tag/Link-5.0b4), released
-17 December 2026. This is a pre-release. If you build Link into your own app, pick up the fix
-when it reaches the stable release you track.
+17 December 2026. It's a pre-release, so if you build Link into your own app, pick up the fix
+when it lands in the stable release you track.
 
 ## Credit
 
@@ -55,4 +54,4 @@ fixed in that release.
 
 ## Details
 
-Withheld until the fix is in a stable release.
+I'm keeping this back until the fix is in a stable release.

@@ -27,7 +27,7 @@ Which versions, and which were actually tested.
 
 ## Impact
 
-What someone could do, who could do it, and what they could not do.
+What someone could do, who could do it, and what they couldn't.
 
 ## Timeline
 
@@ -48,4 +48,4 @@ Link to where the vendor credits the report. Name anyone else credited.
 
 ## Details
 
-Either "Withheld until the fix is in a stable release", or a link to the write-up.
+Either "I'm keeping this back until the fix is in a stable release", or a link to the write-up.
