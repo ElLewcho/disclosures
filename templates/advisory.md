@@ -1,6 +1,6 @@
 ---
 id: ELW-YYYY-NNN
-title: Product: one-line description in plain words
+title: "Product: one-line description in plain words"
 vendor:
 product:
 status: fixed-prerelease

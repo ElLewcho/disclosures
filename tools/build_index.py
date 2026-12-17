@@ -5,6 +5,7 @@
     python tools/build_index.py --check   fail if a file is invalid or the table is out of date
 
 Each advisory file starts with a block of "key: value" lines between two "---" lines.
+GitHub displays that block as YAML, so a value containing a colon needs double quotes.
 No third-party packages are needed.
 """
 import re
@@ -40,7 +41,15 @@ def read_front_matter(path):
         key, sep, value = line.partition(":")
         if not sep:
             raise ValueError(f"line {n}: expected 'key: value'")
-        fields[key.strip()] = value.strip()
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] == '"':
+            value = value[1:-1]
+            if '"' in value or "\\" in value:
+                raise ValueError(f"line {n}: no quotes or backslashes inside a quoted value")
+        elif ": " in value or value.endswith(":") or " #" in value or value[:1] in set("\"'[]{}&*!|>%@`#-?,"):
+            # GitHub shows this block as YAML, which is stricter than this script.
+            raise ValueError(f"line {n}: put double quotes around the value of '{key.strip()}'")
+        fields[key.strip()] = value
     raise ValueError("no closing '---' line")
 
 

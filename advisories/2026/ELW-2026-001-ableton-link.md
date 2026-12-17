@@ -1,6 +1,6 @@
 ---
 id: ELW-2026-001
-title: Ableton Link: handling of malformed network messages
+title: "Ableton Link: handling of malformed network messages"
 vendor: Ableton
 product: Link
 status: fixed-prerelease
